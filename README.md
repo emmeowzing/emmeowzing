@@ -2,6 +2,6 @@
 
 Nature · AI · People
 
-📄 [Résumé](https://resume.tiger-lily-plants.com) · 🔗 [LinkedIn](https://www.linkedin.com/in/emmeowzing/)
+📄 [Résumé](https://resume.aperiodicity.com) · 🔗 [LinkedIn](https://www.linkedin.com/in/emmeowzing/)
 
 I'm a platform engineer with a background in SRE, cloud infrastructure, and developer tooling. I build tools for understanding complex systems, testing their behavior, and making them easier to operate.
